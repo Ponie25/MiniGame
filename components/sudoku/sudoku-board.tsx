@@ -198,6 +198,13 @@ export function SudokuBoard({
                       (Math.floor(selectedCell / 9 / 3) === Math.floor(row / 3) &&
                         Math.floor((selectedCell % 9) / 3) === Math.floor(col / 3)));
 
+                  // Check if this cell has the same number as the selected cell
+                  const selectedCellValue = selectedCell !== null ? cells[selectedCell].value : 0;
+                  const isSameNumber =
+                    selectedCellValue !== 0 &&
+                    cell.value === selectedCellValue &&
+                    cell.value !== 0;
+
                   return (
                     <button
                       key={index}
@@ -214,9 +221,11 @@ export function SudokuBoard({
                           cell.color !== 'none'
                             ? getCellColorClass(cell.color)
                             : isSelected
-                            ? 'bg-primary/30'
+                            ? 'bg-primary/20'
+                            : isSameNumber
+                            ? 'bg-primary/20'
                             : isHighlighted
-                            ? 'bg-primary/10'
+                            ? 'bg-primary/5'
                             : 'bg-card hover:bg-muted'
                         }
                         ${isSelected ? 'ring-2 ring-primary ring-inset' : ''}
