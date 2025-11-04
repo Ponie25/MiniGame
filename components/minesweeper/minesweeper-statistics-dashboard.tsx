@@ -48,7 +48,7 @@ export function MinesweeperStatisticsDashboard({
   };
 
   const getIconComponent = (iconName: string) => {
-    const Icon = (LucideIcons as Record<string, React.ComponentType<{ className?: string }>>)[iconName];
+    const Icon = (LucideIcons as any)[iconName];
     return Icon ? <Icon className="w-8 h-8" /> : null;
   };
 

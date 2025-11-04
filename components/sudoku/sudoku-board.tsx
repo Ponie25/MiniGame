@@ -224,7 +224,7 @@ export function SudokuBoard({
                         ${!gameOver && !cell.isFixed ? 'cursor-pointer active:scale-95' : ''}
                       `}
                     >
-                      {renderCellContent(cell, index)}
+                      {renderCellContent(cell)}
                     </button>
                   );
                 })}
