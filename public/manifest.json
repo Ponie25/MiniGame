@@ -1,0 +1,59 @@
+{
+  "name": "Mini Games - Tic Tac Toe, Minesweeper & Sudoku",
+  "short_name": "Mini Games",
+  "description": "Play Tic Tac Toe, Minesweeper, and Sudoku with statistics, achievements, and multiple difficulty levels",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#ffffff",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["games", "entertainment"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Tic Tac Toe",
+      "short_name": "TTT",
+      "description": "Play Tic Tac Toe",
+      "url": "/?game=tictactoe",
+      "icons": [
+        {
+          "src": "/icon.svg",
+          "sizes": "any"
+        }
+      ]
+    },
+    {
+      "name": "Minesweeper",
+      "short_name": "Mines",
+      "description": "Play Minesweeper",
+      "url": "/?game=minesweeper",
+      "icons": [
+        {
+          "src": "/icon.svg",
+          "sizes": "any"
+        }
+      ]
+    },
+    {
+      "name": "Sudoku",
+      "short_name": "Sudoku",
+      "description": "Play Sudoku",
+      "url": "/?game=sudoku",
+      "icons": [
+        {
+          "src": "/icon.svg",
+          "sizes": "any"
+        }
+      ]
+    }
+  ]
+}
+
